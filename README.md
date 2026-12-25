@@ -1,4 +1,4 @@
-<img src="Icon/KeepAwake.png" width="128" alt="KeepAwake icon: a can with wings">
+<img src="Icon/KeepAwake.png" width="128" alt="KeepAwake icon: a can with wings and a bolt">
 
 # KeepAwake
 

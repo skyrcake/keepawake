@@ -38,7 +38,7 @@ enum CanIcon: CaseIterable {
 
     // MARK: Shapes, in a 22 x 18 canvas, centred on x = 11
 
-    static func can(inset: CGFloat = 0) -> NSBezierPath {
+    private static func can(inset: CGFloat = 0) -> NSBezierPath {
         let side = 3.9 - inset, neck = 2.7 - inset * 0.75, bottom = 0.5 + inset, top = 15.3 - inset
         let path = NSBezierPath()
         path.lineJoinStyle = .round
@@ -55,7 +55,7 @@ enum CanIcon: CaseIterable {
         return path
     }
 
-    static let bolt: NSBezierPath = {
+    private static let bolt: NSBezierPath = {
         let path = NSBezierPath()
         path.move(to: NSPoint(x: 12.05, y: 12))
         for (x, y) in [(8.65, 6.7), (10.75, 6.7), (9.95, 2.8), (13.35, 8.2), (11.25, 8.2)] {
@@ -65,6 +65,7 @@ enum CanIcon: CaseIterable {
         return path
     }()
 
+    /// Also drawn on the app icon, see Icon/main.swift.
     static let wings: NSBezierPath = {
         let path = NSBezierPath()
         for side in [1, -1] as [CGFloat] {
@@ -81,7 +82,7 @@ enum CanIcon: CaseIterable {
         return path
     }()
 
-    static func drawLid() {
+    private static func drawLid() {
         NSBezierPath(roundedRect: NSRect(x: 7.6, y: 14.9, width: 6.8, height: 1.5), xRadius: 0.7, yRadius: 0.7).fill()
         line((10.7, 16.4), (12.6, 17.4), width: 1)
     }
